@@ -26,33 +26,33 @@
 
 🌐 [Portal Peserta](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Portal%E2%80%90Peserta)
 
-📝 [Pendaftaran Peserta](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Pendaftaran-Peserta)
+📝 [Pendaftaran Peserta](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Pendaftaran%E2%80%90Peserta)
 
-🔎 [Cek Status Pendaftaran](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Cek-Status-Pendaftaran)
+🔎 [Cek Status Pendaftaran](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Cek%E2%80%90Status%E2%80%90Pendaftaran)
 
-🔐 [Login / Aktivasi Akun](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Login-Aktivasi-Akun)
+🔐 [Login / Aktivasi Akun](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Login%E2%80%90Aktivasi%E2%80%90Akun)
 
-👤 [Dashboard Peserta](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Dashboard-Peserta)
+👤 [Dashboard Peserta](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Dashboard%E2%80%90Peserta)
 
 ### 🛠 Administrator
 
-📊 [Dashboard Admin](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Dashboard-Admin)
+📊 [Dashboard Admin](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Dashboard%E2%80%90Admin)
 
 ### ⚙️ Technical Documentation
 
-🔗 [API Documentation](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-API-Documentation)
+🔗 [API Documentation](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90API%E2%80%90Documentation)
 
-🗂 [Data Structure](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Data-Structure)
+🗂 [Data Structure](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Data%E2%80%90Structure)
 
-📄 [Document Management](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Document-Management)
+📄 [Document Management](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Document%E2%80%90Management)
 
-🛡 [Security](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Security)
+🛡 [Security](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Security)
 
-🚀 [Deployment](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Deployment)
+🚀 [Deployment](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Deployment)
 
-📝 [Development Notes](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Development-Notes)
+📝 [Development Notes](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Development%E2%80%90Notes)
 
-📋 [Changelog](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Changelog)
+📋 [Changelog](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Changelog)
 
 ---
 
