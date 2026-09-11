@@ -356,21 +356,23 @@ Full Stack Developer — DIGITAL SOLUTION
 
 ## 🔙 Navigasi Dokumentasi
 
-[← Development Notes](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Development-Notes)
+[← Development Notes](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Development%E2%80%90Notes)
 
-[← Deployment](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Deployment)
+[← Deployment](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Deployment)
 
-[← Security](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Security)
+[← Security](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Security)
 
-[← Document Management](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Document-Management)
+[← Document Management](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Document%E2%80%90Management)
 
-[← Data Structure](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Data-Structure)
+[← Data Structure](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Data%E2%80%90Structure)
 
-[← API Documentation](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-API-Documentation)
+[← API Documentation](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90API%E2%80%90Documentation)
 
-[← Dashboard Admin](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Dashboard-Admin)
+[← Dashboard Admin](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Dashboard%E2%80%90Admin)
 
 [← Program Ketahanan Pangan](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Program-Ketahanan-Pangan)
+
+[← Projects](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Projects)
 
 ---
 
