@@ -206,9 +206,13 @@ Full Stack Developer — DIGITAL SOLUTION
 
 ## 🔙 Navigasi Dokumentasi
 
-[← Pendaftaran Peserta](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Pendaftaran-Peserta)
+[← Pendaftaran Peserta](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Pendaftaran%E2%80%90Peserta)
 
-[← Portal Peserta](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Portal-Peserta)
+[← Portal Peserta](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Portal%E2%80%90Peserta)
+
+[→ Login / Aktivasi Akun](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Login%E2%80%90Aktivasi%E2%80%90Akun)
+
+[→ Dashboard Peserta](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Dashboard%E2%80%90Peserta)
 
 [← Program Ketahanan Pangan](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Program-Ketahanan-Pangan)
 
