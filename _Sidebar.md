@@ -18,7 +18,7 @@
 
 ## Projects
 
-🌾 [Program Ketahanan Pangan](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Projects#program-ketahanan-pangan)
+🌾 [Program Ketahanan Pangan](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Program-Ketahanan-Pangan)
 
 ---
 
