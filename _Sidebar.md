@@ -6,7 +6,7 @@
 
 👨‍💻 [[About]]
 
-💻 [[Skills-and-Technology|Skills & Technology]]
+💻 [Skills & Technology](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Skills-and-Technology)
 
 🚀 [[Services]]
 
@@ -18,7 +18,7 @@
 
 ## Projects
 
-🌾 [[Projects#program-ketahanan-pangan|Program Ketahanan Pangan]]
+🌾 [Program Ketahanan Pangan](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Projects#program-ketahanan-pangan)
 
 ---
 
