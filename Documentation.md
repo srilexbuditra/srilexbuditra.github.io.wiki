@@ -2,257 +2,116 @@
 
 ## 📚 Documentation Center
 
-Selamat datang di pusat dokumentasi pengembangan **Srilex Buditra**.
+Selamat datang di pusat dokumentasi **Srilex Buditra**.
 
-Halaman ini digunakan sebagai titik awal untuk memahami profile, teknologi, layanan, project, arsitektur sistem, API, deployment, keamanan, serta catatan pengembangan.
+Halaman ini menjadi titik utama untuk mengakses dokumentasi personal branding, project, serta dokumentasi teknis **Program Ketahanan Pangan**.
 
 > **Clear documentation makes better systems.**
 
 ---
 
-## 🧭 Main Documentation
+## 👨‍💻 Personal Documentation
 
-### 👨‍💻 Profile
-
-Informasi mengenai identitas profesional, pendekatan pengembangan, dan fokus sebagai Full Stack Developer.
-
-➡️ [[About]]
-
----
-
-### 💻 Skills & Technology
-
-Dokumentasi mengenai teknologi, tools, dan area pengembangan yang digunakan.
-
-➡️ [[Skills-and-Technology]]
+- [Home](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Home)
+- [About](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/About)
+- [Skills & Technology](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Skills-and-Technology)
+- [Services](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Services)
+- [Projects](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Projects)
 
 ---
 
-### 🚀 Services
+# 🌾 Program Ketahanan Pangan
 
-Informasi mengenai layanan dan solusi digital yang dapat dikembangkan.
+## Overview
 
-➡️ [[Services]]
-
----
-
-### 📂 Projects
-
-Ringkasan project, aplikasi, website, dan sistem digital yang dikembangkan.
-
-➡️ [[Projects]]
+- [Program Ketahanan Pangan](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Program-Ketahanan-Pangan)
 
 ---
 
-## 🏗️ System Architecture
+## 👨‍🌾 Dokumentasi Peserta
 
-Bagian ini digunakan untuk mendokumentasikan struktur dan arsitektur sistem.
+1. [Portal Peserta](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Portal%E2%80%90Peserta)
+2. [Pendaftaran Peserta](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Pendaftaran%E2%80%90Peserta)
+3. [Cek Status Pendaftaran](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Cek%E2%80%90Status%E2%80%90Pendaftaran)
+4. [Login / Aktivasi Akun](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Login%E2%80%90Aktivasi%E2%80%90Akun)
+5. [Dashboard Peserta](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Dashboard%E2%80%90Peserta)
 
-Dokumentasi dapat mencakup:
-
-- Application Architecture
-- Frontend Structure
-- Backend Structure
-- Database Architecture
-- API Architecture
-- Authentication Flow
-- Data Flow
-- External Integration
-- Cloud Infrastructure
-- Security Architecture
-
-Dokumentasi arsitektur yang lebih lengkap akan tersedia pada halaman tersendiri.
+**Portal → Pendaftaran → Pemeriksaan Status → Login / Aktivasi → Dashboard Peserta**
 
 ---
 
-## 🔗 API Documentation
+## 🛠 Dokumentasi Administrator
 
-API Documentation digunakan untuk menjelaskan komunikasi antara frontend, backend, database, serta layanan lain.
-
-Dokumentasi dapat mencakup:
-
-- API Overview
-- Endpoint Structure
-- Request Method
-- Request Parameters
-- Request Body
-- Response Format
-- Authentication
-- Authorization
-- Validation
-- Error Handling
-- Rate Limiting
-- Security
-
-Informasi sensitif seperti API secret, access token, dan credential tidak ditampilkan dalam dokumentasi publik.
+- [Dashboard Admin](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Dashboard%E2%80%90Admin)
 
 ---
 
-## 🗄️ Database Documentation
+## ⚙️ Technical Documentation
 
-Dokumentasi database digunakan untuk membantu memahami struktur dan hubungan data dalam sistem.
-
-Dokumentasi dapat mencakup:
-
-- Database Structure
-- Tables / Collections
-- Relations
-- Data Flow
-- Validation
-- Indexing
-- Query Strategy
-- Backup Planning
-- Security
-
-Data pribadi pengguna tidak ditampilkan dalam dokumentasi publik.
+1. [API Documentation](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90API%E2%80%90Documentation)
+2. [Data Structure](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Data%E2%80%90Structure)
+3. [Document Management](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Document%E2%80%90Management)
+4. [Security](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Security)
+5. [Deployment](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Deployment)
+6. [Development Notes](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Development%E2%80%90Notes)
+7. [Changelog](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Changelog)
 
 ---
 
-## ☁️ Deployment & Infrastructure
+## 🔗 System Architecture
 
-Dokumentasi deployment menjelaskan bagaimana aplikasi atau website dipublikasikan dan dijalankan.
+**Portal Peserta**
+→ **Registration**
+→ **Status Verification**
+→ **Account Activation**
+→ **Participant Dashboard**
 
-Area dokumentasi dapat mencakup:
+Untuk administrator:
 
-- GitHub
-- GitHub Pages
-- Domain
-- DNS
-- SSL/TLS
-- CDN
-- Cloud Infrastructure
-- Server Configuration
-- API Deployment
-- CI/CD
-- Performance Optimization
-- Monitoring
+**Admin Authentication**
+→ **Dashboard Admin**
+→ **Admin API**
+→ **Registration Data**
+→ **Document Management**
+→ **Verification**
 
 ---
 
-## 🔐 Security Documentation
+## 🔐 Security & Privacy
 
-Security menjadi bagian penting dalam proses pengembangan.
-
-Dokumentasi keamanan dapat mencakup:
-
-- HTTPS
-- Authentication
-- Authorization
-- Input Validation
-- CORS
-- Content Security Policy
-- Security Headers
-- Rate Limiting
-- Secret Management
-- Access Control
-- API Security
-
----
-
-## 🔒 Sensitive Information
-
-Dokumentasi publik **tidak boleh menyimpan atau menampilkan**:
+Dokumentasi publik tidak menampilkan:
 
 - Password
-- API Secret
-- Access Token
-- ADMIN API Token
-- Private Key
-- Database Credential
-- Secret Environment Variable
-- Data identitas pribadi pengguna
-- Dokumen pribadi
-- Credential administrator
-
-Secret dan credential harus disimpan melalui mekanisme yang aman dan terpisah dari dokumentasi publik.
-
----
-
-## 🌾 Project Documentation
-
-Project yang membutuhkan dokumentasi lebih mendalam akan dibuatkan halaman khusus.
-
-Salah satu project yang dikembangkan:
-
-### Program Ketahanan Pangan
-
-Dokumentasi project dapat mencakup:
-
-- Project Overview
-- Portal Peserta
-- Registration System
-- Status Verification
-- Account Activation
-- Dashboard Peserta
-- Dashboard Admin
-- API
-- Document Management
-- Security
-- Deployment
-- Development Notes
-
-Dokumentasi teknis project akan dipisahkan dari halaman personal branding agar struktur Wiki tetap jelas.
+- API secret
+- ADMIN_API_TOKEN
+- Authorization token asli
+- Session token
+- Private key
+- Database credential
+- Storage credential
+- NIK peserta asli
+- Nomor KK peserta asli
+- Dokumen KTP / KK
+- Object key produksi
+- Data pribadi peserta
 
 ---
 
-## 📝 Development Notes
+## 🧭 Recommended Reading Order
 
-Development Notes digunakan untuk mencatat informasi yang membantu proses pengembangan dan maintenance.
+Untuk pengguna:
 
-Catatan dapat mencakup:
+**Program Overview → Portal Peserta → Pendaftaran → Cek Status → Login / Aktivasi → Dashboard Peserta**
 
-- Feature Development
-- Bug Fix
-- UI / UX Improvement
-- Security Improvement
-- API Changes
-- Infrastructure Changes
-- Performance Improvement
-- Compatibility Notes
+Untuk administrator dan teknis:
+
+**Dashboard Admin → API Documentation → Data Structure → Document Management → Security → Deployment → Development Notes → Changelog**
 
 ---
 
-## 🔄 Changelog
-
-Perubahan penting pada project dapat dicatat melalui Changelog.
-
-Format dokumentasi dapat berupa:
-
-**Date → Version → Change → Status**
-
-Contoh kategori:
-
-- Added
-- Changed
-- Improved
-- Fixed
-- Security
-- Deprecated
-
----
-
-## 🧩 Documentation Structure
-
-Struktur dokumentasi utama:
-
-**Home**  
-→ **About**  
-→ **Skills & Technology**  
-→ **Services**  
-→ **Projects**  
-→ **Documentation**
-
-Dokumentasi teknis berikutnya akan dikembangkan secara bertahap di bawah struktur tersebut.
-
----
-
-## 🎯 Documentation Principle
-
-Dokumentasi dibuat dengan prinsip:
+## 📝 Documentation Principle
 
 **Clear · Structured · Useful · Secure · Maintainable**
-
-Tujuannya bukan hanya mencatat apa yang telah dibuat, tetapi membantu sistem tetap mudah dipahami dan dikembangkan di masa mendatang.
 
 ---
 
