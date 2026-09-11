@@ -24,7 +24,7 @@
 
 ### 👨‍🌾 Peserta
 
-🌐 [Portal Peserta](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Portal-Peserta)
+🌐 [Portal Peserta](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Portal%E2%80%90Peserta)
 
 📝 [Pendaftaran Peserta](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Pendaftaran-Peserta)
 
