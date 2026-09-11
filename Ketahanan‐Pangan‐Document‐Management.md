@@ -434,13 +434,21 @@ Full Stack Developer — DIGITAL SOLUTION
 
 ## 🔙 Navigasi Dokumentasi
 
-[← Data Structure](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Data-Structure)
+[← Data Structure](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Data%E2%80%90Structure)
 
-[← API Documentation](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-API-Documentation)
+[← API Documentation](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90API%E2%80%90Documentation)
 
-[← Dashboard Admin](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Dashboard-Admin)
+[→ Security](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Security)
+
+[→ Deployment](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Deployment)
+
+[→ Development Notes](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Development%E2%80%90Notes)
+
+[→ Changelog](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Changelog)
 
 [← Program Ketahanan Pangan](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Program-Ketahanan-Pangan)
+
+[← Projects](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Projects)
 
 ---
 
