@@ -365,19 +365,19 @@ Full Stack Developer — DIGITAL SOLUTION
 
 ## 🔙 Navigasi Dokumentasi
 
-[← Dashboard Admin](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Dashboard-Admin)
+[← Dashboard Admin](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Dashboard%E2%80%90Admin)
 
-[← Dashboard Peserta](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Dashboard-Peserta)
+[→ Data Structure](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Data%E2%80%90Structure)
 
-[← Login / Aktivasi Akun](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Login-Aktivasi-Akun)
+[→ Document Management](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Document%E2%80%90Management)
 
-[← Cek Status Pendaftaran](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Cek-Status-Pendaftaran)
+[→ Security](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Security)
 
-[← Pendaftaran Peserta](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Pendaftaran-Peserta)
-
-[← Portal Peserta](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan-Pangan-Portal-Peserta)
+[→ Deployment](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Ketahanan%E2%80%90Pangan%E2%80%90Deployment)
 
 [← Program Ketahanan Pangan](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Program-Ketahanan-Pangan)
+
+[← Projects](https://github.com/srilexbuditra/srilexbuditra.github.io/wiki/Projects)
 
 ---
 
